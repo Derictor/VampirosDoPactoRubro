@@ -18,3 +18,12 @@ Testar o familiar e o lobo em Idle/Walk; depois elaborar modelos próprios, comp
 - Alterações de mapa 3D = repouso, movimento e reações; habilidades/som de combate = interface de cartas.
 - Publicar mudanças em branches experimentais primeiro, nunca afirmar integração in-game sem teste real.
 - Encerrar Thea 2 após os testes, deixando o executável fechado.
+
+
+## Balanceamento dos eventos e cartas iniciais — 2026-12-08
+### ANTES
+Derictor começava por carta UseCost=2 e UnlockCost=2 no domínio Magia; recrutamento raro por evento 30% desde turno 29 e exigência de noite.
+### AGORA (candidato)
+Carta UnlockCost=12, UseCost=5, Magia (relacionado a Horz e Nyia; não existe domínio Sombra separado no código). Evento noturno reduzido para rolagem de 12%, mantendo turno mínimo 29.
+### DEPOIS
+Confirmar carta, domínio, exigência de noite e exclusividade de personagem; eventos de rituais/forja dependentes de recursos não devem ficar aleatórios.

@@ -1,5 +1,5 @@
 <TRAIT_CARD_CARDS>
-  <TRAIT_CARD-DL_NIGHT_SPAWN UnlockCost="2" UseCost="2">
+  <TRAIT_CARD-DL_NIGHT_SPAWN UnlockCost="12" UseCost="5">
     <DescriptionInfo Name="DES_DL_NIGHT_SPAWN" Description="DES_DL_NIGHT_SPAWN_DES" IconName="DL_DerictorPortrait" />
     <AddSubrace Value="SUBRACE-DL_DERICTOR" />
     <DomainType Value="TAG-DOMAIN_MAGIC" />
