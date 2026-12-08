@@ -1,0 +1,16 @@
+<BUILDINGS_TECH>
+  <BUILDING_TECH-DL_FORJA_RUBRA UpgradeCost="3">
+    <DescriptionInfo Name="Forja Rubra" Description="Os ferreiros de Derictor recebem um bônus de fabricação." IconName="BuildingForgeStone" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <BuildingRecipe Value="BUILD_REC-DL_FORJA_RUBRA" />
+    </UnlockRecipe>
+    <ParentBuildingTech Value="BUILDING_TECH-FORGE" />
+  </BUILDING_TECH-DL_FORJA_RUBRA>
+  <BUILDING_TECH-DL_FORJA_RUBRA_RITO UpgradeCost="1">
+    <DescriptionInfo Name="Têmpera de Brasa" Description="Concede ao grupo o efeito ritual Dom do Fogo." IconName="RitualFireGift" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <RitualRecipe Value="RITUAL_REC-DL_FORJA_RUBRA" />
+    </UnlockRecipe>
+    <ParentBuildingTech Value="BUILDING_TECH-DL_FORJA_RUBRA" />
+  </BUILDING_TECH-DL_FORJA_RUBRA_RITO>
+</BUILDINGS_TECH>

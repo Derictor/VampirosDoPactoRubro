@@ -11,11 +11,28 @@ namespace GameScript
         private const string RecruitedId = "TAG-DL_UNIQUE_RECRUITED";
 
         [ScriptAttribute(null)]
+        public static void FMO_DL_DiscoverResearch(NOAdventureStatus status, AdventureEventData data,
+            LogicModifier modifier, AdvNode node)
+        {
+            var game = GameInstance.Get();
+            var group = data.GetMainPlayerGroup();
+            var discovery = Globals.GetInstanceFromDB<Tag>("TAG-DL_TECH_DISCOVERED");
+            if (game == null || group == null || group.abstractGroup || discovery == null ||
+                group.ownerID != data.GetMainPlayerID())
+                return;
+
+            game.sharedAttributes.SetBaseTo(discovery, FInt.ONE);
+            foreach (var member in group.GetCharactersAsList())
+                if (member != null)
+                    member.attributes.SetBaseTo(discovery, FInt.ONE);
+        }
+
+        [ScriptAttribute(null)]
         public static bool FRA_DL_UniqueRecruitment(AdventureEventData data, LogicResultAction action, AdvNode node)
         {
             var game = GameInstance.Get();
             return IsAvailable(game) &&
-                (game.GetPlayers().Count <= 1 || Random.Range(0, 100) < 30);
+                Random.Range(0, 100) < 30;
         }
 
         [ScriptAttribute(null)]

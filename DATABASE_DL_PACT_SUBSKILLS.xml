@@ -36,4 +36,66 @@
       <SubskillAttribute Identifier="TAG-WITS" AttributeStringValue="+" AttributeFloatValue="-1" />
     </SubskillAttributesOnLevel>
   </SUBSKILL-DL_PACT_WEAKNESS>
+  <SUBSKILL-DL_FORJA_AMULETO>
+    <DescriptionInfo Name="Medalhão da Brasa Guardada" Description="Amuleto de prata e quartzo da oficina. Aumenta Misticismo." IconName="DL_FORJA_AMULETO" />
+    <ShortInfo TriggerIcon="TAG-TRIGGER_PASSIVE" DamageIcon="TAG-DAMAGE_ADD_MYSTICISM" TargetIcon="TAG-TARGET_SELF" AttackInfo="{SCRIPT:SI_DefaultAttributeChange}" />
+    <Trigger Priority="10" RequiredToBeInFrontline="FALSE" RequiredToBeInBackline="FALSE">
+      <TriggerGroup Value="Passive" />
+      <TriggerScript ScriptName="" />
+    </Trigger>
+    <Targets>
+      <TargetScript ScriptName="Trg_Self" />
+      <TargetCountRange MinimumCount="1" MaximumCount="1" TargetIndication="Random" />
+    </Targets>
+    <Activation ScriptName="WAct_AttributeChange" />
+    <SubskillAttributesOnLevel Level="0" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-MYSTICISM" AttributeStringValue="+" AttributeFloatValue="0" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="1" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-MYSTICISM" AttributeStringValue="+" AttributeFloatValue="1.0" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="2" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-MYSTICISM" AttributeStringValue="+" AttributeFloatValue="1.3" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="3" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-MYSTICISM" AttributeStringValue="+" AttributeFloatValue="1.6" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="4" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-MYSTICISM" AttributeStringValue="+" AttributeFloatValue="1.9" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="5" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-MYSTICISM" AttributeStringValue="+" AttributeFloatValue="2.2" />
+    </SubskillAttributesOnLevel>
+  </SUBSKILL-DL_FORJA_AMULETO>
+  <SUBSKILL-DL_FORJA_AVENTAL>
+    <DescriptionInfo Name="Avental da Forja Itinerante" Description="Ferramenta de ofício. O couro grosso protege as ferramentas e concede bônus de Fabricação." IconName="DL_FORJA_AVENTAL" />
+    <ShortInfo TriggerIcon="TAG-TRIGGER_PASSIVE" DamageIcon="TAG-DAMAGE_ADD_CRAFTING" TargetIcon="TAG-TARGET_SELF" AttackInfo="{SCRIPT:SI_DefaultAttributeChange}" />
+    <Trigger Priority="10" RequiredToBeInFrontline="FALSE" RequiredToBeInBackline="FALSE">
+      <TriggerGroup Value="Passive" />
+      <TriggerScript ScriptName="" />
+    </Trigger>
+    <Targets>
+      <TargetScript ScriptName="Trg_Self" />
+      <TargetCountRange MinimumCount="1" MaximumCount="1" TargetIndication="Random" />
+    </Targets>
+    <Activation ScriptName="WAct_AttributeChange" />
+    <SubskillAttributesOnLevel Level="0" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-CRAFTING" AttributeStringValue="+" AttributeFloatValue="0" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="1" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-CRAFTING" AttributeStringValue="+" AttributeFloatValue="1.0" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="2" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-CRAFTING" AttributeStringValue="+" AttributeFloatValue="1.3" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="3" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-CRAFTING" AttributeStringValue="+" AttributeFloatValue="1.6" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="4" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-CRAFTING" AttributeStringValue="+" AttributeFloatValue="1.9" />
+    </SubskillAttributesOnLevel>
+    <SubskillAttributesOnLevel Level="5" PowerLevel="0.0">
+      <SubskillAttribute Identifier="TAG-CRAFTING" AttributeStringValue="+" AttributeFloatValue="2.2" />
+    </SubskillAttributesOnLevel>
+  </SUBSKILL-DL_FORJA_AVENTAL>
 </SUBSKILLS_WORLD>

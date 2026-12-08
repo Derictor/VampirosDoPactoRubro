@@ -1,0 +1,7 @@
+<TAGS>
+  <TAG-DL_FORJA_RUBRA Visible="TRUE">
+    <DescriptionInfo Name="Forja Rubra" Description="Os ferreiros de Derictor recebem um bônus de fabricação." IconName="BuildingForgeStone" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-BUILDING" />
+  </TAG-DL_FORJA_RUBRA>
+</TAGS>

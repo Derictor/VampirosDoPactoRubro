@@ -39,4 +39,74 @@
       <SkillGroupSingleFilter Name="DL_PactWeakness" Requirement="NecessaryType" />
     </SkillGroupFilters>
   </SKILL_PACK-DL_PACT_WEAKNESS>
+  <SKILL_PACK-DL_FORJA_ARCO>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_ARCO" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_ARCO" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_ARCO>
+  <SKILL_PACK-DL_FORJA_BESTA>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_BESTA" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_BESTA" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_BESTA>
+  <SKILL_PACK-DL_FORJA_PISTOLA>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_PISTOLA" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_PISTOLA" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_PISTOLA>
+  <SKILL_PACK-DL_FORJA_RAPIER>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_RAPIER" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_RAPIER" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_RAPIER>
+  <SKILL_PACK-DL_FORJA_ADAGA>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_ADAGA" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_ADAGA" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_ADAGA>
+  <SKILL_PACK-DL_FORJA_MARTELO>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_MARTELO" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_MARTELO" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_MARTELO>
+  <SKILL_PACK-DL_FORJA_GUISARME>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_GUISARME" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_GUISARME" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_GUISARME>
+  <SKILL_PACK-DL_FORJA_CHICOTE>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_CHICOTE" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_CHICOTE" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_CHICOTE>
+  <SKILL_PACK-DL_FORJA_AMULETO>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_AMULETO" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_AMULETO" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_AMULETO>
+  <SKILL_PACK-DL_FORJA_AVENTAL>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_AVENTAL" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_AVENTAL" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_AVENTAL>
 </SKILLS_PACKS>

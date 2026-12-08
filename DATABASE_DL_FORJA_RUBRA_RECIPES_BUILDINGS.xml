@@ -1,0 +1,19 @@
+<RECEIPTS_BUILDING>
+  <BUILD_REC-DL_FORJA_RUBRA Durability="40">
+    <RecipeBase ResearchCost="3" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Forja Rubra" Description="Os ferreiros de Derictor recebem um bônus de fabricação." IconName="BuildingForgeStone" />
+      <CountedTag Tag="TAG-DL_FORJA_RUBRA" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="45">
+          <Resource Value="RES-SANDSTONE" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="26">
+          <Resource Value="RES-STEEL" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_RUBRA" />
+  </BUILD_REC-DL_FORJA_RUBRA>
+</RECEIPTS_BUILDING>

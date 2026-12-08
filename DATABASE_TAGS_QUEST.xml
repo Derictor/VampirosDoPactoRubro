@@ -54,4 +54,57 @@
   <TAG-DL_UNIQUE_RECRUITED Visible="FALSE" UseCount="TRUE">
     <TagType Value="WorldType" />
   </TAG-DL_UNIQUE_RECRUITED>
+  <TAG-DL_TECH_DISCOVERED Visible="FALSE" UseCount="TRUE">
+    <TagType Value="CharacterType" />
+  </TAG-DL_TECH_DISCOVERED>
+  <TAG-DL_FORJA_ARCO Visible="FALSE" UseCount="TRUE">
+    <DescriptionInfo Name="Arco da Vigília Rubra" Description="Tiro físico rápido. Escala com Percepção." IconName="DL_FORJA_ARCO" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-BOW" />
+  </TAG-DL_FORJA_ARCO>
+  <TAG-DL_FORJA_BESTA Visible="FALSE" UseCount="TRUE">
+    <DescriptionInfo Name="Besta do Postigo" Description="Virote lento de dano verdadeiro de essência. Escala com Inteligência." IconName="DL_FORJA_BESTA" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-BOW" />
+  </TAG-DL_FORJA_BESTA>
+  <TAG-DL_FORJA_PISTOLA Visible="FALSE" UseCount="TRUE">
+    <DescriptionInfo Name="Pistola de Roda do Anoitecer" Description="Disparo físico de uma mão. Escala com Percepção e tem atraso alto." IconName="DL_FORJA_PISTOLA" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-BOW" />
+  </TAG-DL_FORJA_PISTOLA>
+  <TAG-DL_FORJA_RAPIER Visible="FALSE" UseCount="TRUE">
+    <DescriptionInfo Name="Rapieira do Pacto" Description="Estocada célere na linha de frente. Escala com Percepção." IconName="DL_FORJA_RAPIER" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-MELEE_WEAPON" />
+  </TAG-DL_FORJA_RAPIER>
+  <TAG-DL_FORJA_ADAGA Visible="FALSE" UseCount="TRUE">
+    <DescriptionInfo Name="Adaga de Aparar" Description="Golpe de mão esquerda. Escala com Perspicácia e atrasa a ação enfileirada do alvo." IconName="DL_FORJA_ADAGA" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-MELEE_WEAPON" />
+  </TAG-DL_FORJA_ADAGA>
+  <TAG-DL_FORJA_MARTELO Visible="FALSE" UseCount="TRUE">
+    <DescriptionInfo Name="Martelo Quebra-Selos" Description="Golpe pesado na linha de frente. Escala com Força e causa dano verdadeiro de essência." IconName="DL_FORJA_MARTELO" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-MELEE_WEAPON" />
+  </TAG-DL_FORJA_MARTELO>
+  <TAG-DL_FORJA_GUISARME Visible="FALSE" UseCount="TRUE">
+    <DescriptionInfo Name="Guisarme do Estradeiro" Description="Golpe de duas mãos. Escala com Força e atinge inimigos adjacentes com dano reduzido." IconName="DL_FORJA_GUISARME" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-MELEE_WEAPON" />
+  </TAG-DL_FORJA_GUISARME>
+  <TAG-DL_FORJA_CHICOTE Visible="FALSE" UseCount="TRUE">
+    <DescriptionInfo Name="Chicote da Sentinela" Description="Ataque de uma mão na linha de frente. Escala com Perspicácia e atrasa a ação do alvo." IconName="DL_FORJA_CHICOTE" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-MELEE_WEAPON" />
+  </TAG-DL_FORJA_CHICOTE>
+  <TAG-DL_FORJA_AMULETO Visible="FALSE" UseCount="TRUE">
+    <DescriptionInfo Name="Medalhão da Brasa Guardada" Description="Amuleto de prata e quartzo da oficina. Aumenta Misticismo." IconName="DL_FORJA_AMULETO" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-JEWELLERY" />
+  </TAG-DL_FORJA_AMULETO>
+  <TAG-DL_FORJA_AVENTAL Visible="FALSE" UseCount="TRUE">
+    <DescriptionInfo Name="Avental da Forja Itinerante" Description="Ferramenta de ofício. O couro grosso protege as ferramentas e concede bônus de Fabricação." IconName="DL_FORJA_AVENTAL" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-CRAFTING_TOOL" />
+  </TAG-DL_FORJA_AVENTAL>
 </TAGS_QUEST>

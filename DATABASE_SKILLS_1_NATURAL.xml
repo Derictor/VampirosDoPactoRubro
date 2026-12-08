@@ -20,4 +20,64 @@
     <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
     <SkillSubskill Value="SUBSKILL-CONST_DAY_WEAKNESS" />
   </SKILL-DL_SUNLIGHT>
+  <SKILL-DL_FORJA_ARCO Rarity="0">
+    <DescriptionInfo Name="Arco da Vigília Rubra" Description="Tiro físico rápido. Escala com Percepção." IconName="DL_FORJA_ARCO" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-DL_FORJA_ARCO" />
+    <SkillGroupFilter Value="DL_FORJA_ARCO" />
+  </SKILL-DL_FORJA_ARCO>
+  <SKILL-DL_FORJA_BESTA Rarity="0">
+    <DescriptionInfo Name="Besta do Postigo" Description="Virote lento de dano verdadeiro de essência. Escala com Inteligência." IconName="DL_FORJA_BESTA" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-DL_FORJA_BESTA" />
+    <SkillGroupFilter Value="DL_FORJA_BESTA" />
+  </SKILL-DL_FORJA_BESTA>
+  <SKILL-DL_FORJA_PISTOLA Rarity="0">
+    <DescriptionInfo Name="Pistola de Roda do Anoitecer" Description="Disparo físico de uma mão. Escala com Percepção e tem atraso alto." IconName="DL_FORJA_PISTOLA" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-DL_FORJA_PISTOLA" />
+    <SkillGroupFilter Value="DL_FORJA_PISTOLA" />
+  </SKILL-DL_FORJA_PISTOLA>
+  <SKILL-DL_FORJA_RAPIER Rarity="0">
+    <DescriptionInfo Name="Rapieira do Pacto" Description="Estocada célere na linha de frente. Escala com Percepção." IconName="DL_FORJA_RAPIER" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-DL_FORJA_RAPIER" />
+    <SkillGroupFilter Value="DL_FORJA_RAPIER" />
+  </SKILL-DL_FORJA_RAPIER>
+  <SKILL-DL_FORJA_ADAGA Rarity="0">
+    <DescriptionInfo Name="Adaga de Aparar" Description="Golpe de mão esquerda. Escala com Perspicácia e atrasa a ação enfileirada do alvo." IconName="DL_FORJA_ADAGA" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-DL_FORJA_ADAGA" />
+    <SkillGroupFilter Value="DL_FORJA_ADAGA" />
+  </SKILL-DL_FORJA_ADAGA>
+  <SKILL-DL_FORJA_MARTELO Rarity="0">
+    <DescriptionInfo Name="Martelo Quebra-Selos" Description="Golpe pesado na linha de frente. Escala com Força e causa dano verdadeiro de essência." IconName="DL_FORJA_MARTELO" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-DL_FORJA_MARTELO" />
+    <SkillGroupFilter Value="DL_FORJA_MARTELO" />
+  </SKILL-DL_FORJA_MARTELO>
+  <SKILL-DL_FORJA_GUISARME Rarity="0">
+    <DescriptionInfo Name="Guisarme do Estradeiro" Description="Golpe de duas mãos. Escala com Força e atinge inimigos adjacentes com dano reduzido." IconName="DL_FORJA_GUISARME" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-DL_FORJA_GUISARME" />
+    <SkillGroupFilter Value="DL_FORJA_GUISARME" />
+  </SKILL-DL_FORJA_GUISARME>
+  <SKILL-DL_FORJA_CHICOTE Rarity="0">
+    <DescriptionInfo Name="Chicote da Sentinela" Description="Ataque de uma mão na linha de frente. Escala com Perspicácia e atrasa a ação do alvo." IconName="DL_FORJA_CHICOTE" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-DL_FORJA_CHICOTE" />
+    <SkillGroupFilter Value="DL_FORJA_CHICOTE" />
+  </SKILL-DL_FORJA_CHICOTE>
+  <SKILL-DL_FORJA_AMULETO Rarity="0">
+    <DescriptionInfo Name="Medalhão da Brasa Guardada" Description="Amuleto de prata e quartzo da oficina. Aumenta Misticismo." IconName="DL_FORJA_AMULETO" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-DL_FORJA_AMULETO" />
+    <SkillGroupFilter Value="DL_FORJA_AMULETO" />
+  </SKILL-DL_FORJA_AMULETO>
+  <SKILL-DL_FORJA_AVENTAL Rarity="0">
+    <DescriptionInfo Name="Avental da Forja Itinerante" Description="Ferramenta de ofício. O couro grosso protege as ferramentas e concede bônus de Fabricação." IconName="DL_FORJA_AVENTAL" />
+    <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-DL_FORJA_AVENTAL" />
+    <SkillGroupFilter Value="DL_FORJA_AVENTAL" />
+  </SKILL-DL_FORJA_AVENTAL>
 </SKILLS_1_NATURAL>

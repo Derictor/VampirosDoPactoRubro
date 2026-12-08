@@ -1,0 +1,9 @@
+<SKILLS_BUILDINGS>
+  <SKILL-DL_FORJA_RUBRA Rarity="0">
+    <DescriptionInfo Name="Forja Rubra" Description="Os ferreiros de Derictor recebem um bônus de fabricação." IconName="BuildingForgeStone" />
+    <BaseEssence Amount="45" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-BUILDING_ADD_CRAFTING" />
+    <SkillGroupFilter Value="Building" />
+    <SkillGroupFilter Value="DL_FORJA_RUBRA" />
+  </SKILL-DL_FORJA_RUBRA>
+</SKILLS_BUILDINGS>

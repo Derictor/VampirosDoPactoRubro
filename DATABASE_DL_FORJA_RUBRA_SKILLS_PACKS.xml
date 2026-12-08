@@ -1,0 +1,9 @@
+<SKILLS_PACKS>
+  <SKILL_PACK-DL_FORJA_RUBRA>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-DL_FORJA_RUBRA" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="DL_FORJA_RUBRA" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-DL_FORJA_RUBRA>
+</SKILLS_PACKS>

@@ -1,0 +1,185 @@
+<RECIPES_ITEMS>
+  <ITEM_REC-DL_FORJA_ARCO ItemsAmount="1" WeightMultiplier="1.25">
+    <InventorySlot Value="RightHand" />
+    <InventorySlot Value="LeftHand" />
+    <RecipeBase ResearchCost="2" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Arco da Vigília Rubra" Description="Tiro físico rápido. Escala com Percepção." IconName="DL_FORJA_ARCO" />
+      <CountedTag Tag="TAG-DL_FORJA_ARCO" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="8">
+          <Resource Value="RES-WOOD" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="4">
+          <Resource Value="RES-LEATHER" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_ARCO" />
+  </ITEM_REC-DL_FORJA_ARCO>
+  <ITEM_REC-DL_FORJA_BESTA ItemsAmount="1" WeightMultiplier="1.25">
+    <InventorySlot Value="RightHand" />
+    <InventorySlot Value="LeftHand" />
+    <RecipeBase ResearchCost="3" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Besta do Postigo" Description="Virote lento de dano verdadeiro de essência. Escala com Inteligência." IconName="DL_FORJA_BESTA" />
+      <CountedTag Tag="TAG-DL_FORJA_BESTA" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="7">
+          <Resource Value="RES-WOOD" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="6">
+          <Resource Value="RES-STEEL" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_BESTA" />
+  </ITEM_REC-DL_FORJA_BESTA>
+  <ITEM_REC-DL_FORJA_PISTOLA ItemsAmount="1" WeightMultiplier="0.65">
+    <InventorySlot Value="RightHand" />
+    <RecipeBase ResearchCost="4" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Pistola de Roda do Anoitecer" Description="Disparo físico de uma mão. Escala com Percepção e tem atraso alto." IconName="DL_FORJA_PISTOLA" />
+      <CountedTag Tag="TAG-DL_FORJA_PISTOLA" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="9">
+          <Resource Value="RES-STEEL" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="5">
+          <Resource Value="RES-WOOD" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_PISTOLA" />
+  </ITEM_REC-DL_FORJA_PISTOLA>
+  <ITEM_REC-DL_FORJA_RAPIER ItemsAmount="1" WeightMultiplier="0.65">
+    <InventorySlot Value="RightHand" />
+    <RecipeBase ResearchCost="2" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Rapieira do Pacto" Description="Estocada célere na linha de frente. Escala com Percepção." IconName="DL_FORJA_RAPIER" />
+      <CountedTag Tag="TAG-DL_FORJA_RAPIER" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="7">
+          <Resource Value="RES-STEEL" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="3">
+          <Resource Value="RES-LEATHER" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_RAPIER" />
+  </ITEM_REC-DL_FORJA_RAPIER>
+  <ITEM_REC-DL_FORJA_ADAGA ItemsAmount="1" WeightMultiplier="0.65">
+    <InventorySlot Value="LeftHand" />
+    <RecipeBase ResearchCost="2" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Adaga de Aparar" Description="Golpe de mão esquerda. Escala com Perspicácia e atrasa a ação enfileirada do alvo." IconName="DL_FORJA_ADAGA" />
+      <CountedTag Tag="TAG-DL_FORJA_ADAGA" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="4">
+          <Resource Value="RES-STEEL" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="2">
+          <Resource Value="RES-LEATHER" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_ADAGA" />
+  </ITEM_REC-DL_FORJA_ADAGA>
+  <ITEM_REC-DL_FORJA_MARTELO ItemsAmount="1" WeightMultiplier="0.65">
+    <InventorySlot Value="RightHand" />
+    <RecipeBase ResearchCost="3" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Martelo Quebra-Selos" Description="Golpe pesado na linha de frente. Escala com Força e causa dano verdadeiro de essência." IconName="DL_FORJA_MARTELO" />
+      <CountedTag Tag="TAG-DL_FORJA_MARTELO" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="9">
+          <Resource Value="RES-STEEL" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="4">
+          <Resource Value="RES-WOOD" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_MARTELO" />
+  </ITEM_REC-DL_FORJA_MARTELO>
+  <ITEM_REC-DL_FORJA_GUISARME ItemsAmount="1" WeightMultiplier="1.25">
+    <InventorySlot Value="RightHand" />
+    <InventorySlot Value="LeftHand" />
+    <RecipeBase ResearchCost="3" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Guisarme do Estradeiro" Description="Golpe de duas mãos. Escala com Força e atinge inimigos adjacentes com dano reduzido." IconName="DL_FORJA_GUISARME" />
+      <CountedTag Tag="TAG-DL_FORJA_GUISARME" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="6">
+          <Resource Value="RES-STEEL" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="9">
+          <Resource Value="RES-WOOD" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_GUISARME" />
+  </ITEM_REC-DL_FORJA_GUISARME>
+  <ITEM_REC-DL_FORJA_CHICOTE ItemsAmount="1" WeightMultiplier="0.65">
+    <InventorySlot Value="RightHand" />
+    <RecipeBase ResearchCost="2" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Chicote da Sentinela" Description="Ataque de uma mão na linha de frente. Escala com Perspicácia e atrasa a ação do alvo." IconName="DL_FORJA_CHICOTE" />
+      <CountedTag Tag="TAG-DL_FORJA_CHICOTE" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="9">
+          <Resource Value="RES-LEATHER" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="3">
+          <Resource Value="RES-STEEL" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_CHICOTE" />
+  </ITEM_REC-DL_FORJA_CHICOTE>
+  <ITEM_REC-DL_FORJA_AMULETO ItemsAmount="1" WeightMultiplier="0.65">
+    <InventorySlot Value="Jewellery" />
+    <RecipeBase ResearchCost="2" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Medalhão da Brasa Guardada" Description="Amuleto de prata e quartzo da oficina. Aumenta Misticismo." IconName="DL_FORJA_AMULETO" />
+      <CountedTag Tag="TAG-DL_FORJA_AMULETO" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="6">
+          <Resource Value="RES-SILVER" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="4">
+          <Resource Value="RES-QUARTZ" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_AMULETO" />
+  </ITEM_REC-DL_FORJA_AMULETO>
+  <ITEM_REC-DL_FORJA_AVENTAL ItemsAmount="1" WeightMultiplier="0.65">
+    <InventorySlot Value="Tool" />
+    <RecipeBase ResearchCost="2" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Avental da Forja Itinerante" Description="Ferramenta de ofício. O couro grosso protege as ferramentas e concede bônus de Fabricação." IconName="DL_FORJA_AVENTAL" />
+      <CountedTag Tag="TAG-DL_FORJA_AVENTAL" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="10">
+          <Resource Value="RES-LEATHER" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="3">
+          <Resource Value="RES-STEEL" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-DL_FORJA_AVENTAL" />
+  </ITEM_REC-DL_FORJA_AVENTAL>
+</RECIPES_ITEMS>

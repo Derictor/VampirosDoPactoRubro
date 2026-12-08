@@ -5,7 +5,7 @@
       <logic>
         <FilterBlock>
           <LogicResultAction>
-            <scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="5" />
+            <scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="29" />
           </LogicResultAction>
           <LogicResultAction>
             <scriptCallWithTag scriptName="FRA_PlayersHaveSharedTag" parameter="1" tag="TAG-NIGHT" />
@@ -18,6 +18,13 @@
       <outputs ownerID="1" targetID="2" fromX="365" fromY="-580" />
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="2" positionX="500" positionY="-30" width="350" height="660" image="DL_Event1">
+      <logic>
+        <ModifierBlock>
+          <LogicModifiers>
+            <scriptCallWithTag scriptName="FMO_DL_DiscoverResearch" />
+          </LogicModifiers>
+        </ModifierBlock>
+      </logic>
       <outputs ownerID="2" targetID="3" fromX="825" fromY="-580" name="Ajudar na forja e convidar Derictor a viajar." />
       <outputs ownerID="2" targetID="4" fromX="825" fromY="-660" name="Agradecer a conversa e seguir viagem." />Uma oficina ainda está acesa. O ferreiro, pálido à luz das brasas, puxa para si a magia que escapa de uma lâmina e termina de gravar a têmpera com uma gota do próprio sangue.
 
@@ -421,7 +428,7 @@ Ao notar vocês na porta, o ferreiro pousa a tenaz e sorri.
     <nodes xsi:type="NodeAdventure" ID="2" positionX="500" positionY="-30" width="350" height="660" image="DL_Event4">
       <outputs ownerID="2" targetID="7" fromX="825" fromY="-580" name="Deixar Derictor oferecer um pacto." />
       <outputs ownerID="2" targetID="6" fromX="825" fromY="-820" name="Deixar o lobo seguir." />Um lobo de pelo escuro ronda o grupo há algum tempo. Derictor reconhece o gesto com que ele pede passagem.
-
+  
   — Posso oferecer um lugar ao nosso lado. Cabe a ele aceitar.</nodes>
     <nodes xsi:type="NodeAdventure" ID="3" positionX="960" positionY="-30" width="350" height="660" image="DL_Event4">
       <logic>

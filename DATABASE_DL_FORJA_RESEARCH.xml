@@ -1,0 +1,72 @@
+<ITEMS_TECH>
+  <ITEM_TECH-DL_FORJA_ARCO UpgradeCost="2">
+    <DescriptionInfo Name="Arco da Vigília Rubra" Description="Tiro físico rápido. Escala com Percepção." IconName="DL_FORJA_ARCO" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <ItemRecipe Value="ITEM_REC-DL_FORJA_ARCO" />
+    </UnlockRecipe>
+    <ParentItemTech Value="ITEM_TECH-RANGED_WEAPONS" />
+  </ITEM_TECH-DL_FORJA_ARCO>
+  <ITEM_TECH-DL_FORJA_BESTA UpgradeCost="3">
+    <DescriptionInfo Name="Besta do Postigo" Description="Virote lento de dano verdadeiro de essência. Escala com Inteligência." IconName="DL_FORJA_BESTA" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <ItemRecipe Value="ITEM_REC-DL_FORJA_BESTA" />
+    </UnlockRecipe>
+    <ParentItemTech Value="ITEM_TECH-DL_FORJA_ARCO" />
+  </ITEM_TECH-DL_FORJA_BESTA>
+  <ITEM_TECH-DL_FORJA_PISTOLA UpgradeCost="4">
+    <DescriptionInfo Name="Pistola de Roda do Anoitecer" Description="Disparo físico de uma mão. Escala com Percepção e tem atraso alto." IconName="DL_FORJA_PISTOLA" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <ItemRecipe Value="ITEM_REC-DL_FORJA_PISTOLA" />
+    </UnlockRecipe>
+    <ParentItemTech Value="ITEM_TECH-DL_FORJA_BESTA" />
+  </ITEM_TECH-DL_FORJA_PISTOLA>
+  <ITEM_TECH-DL_FORJA_RAPIER UpgradeCost="2">
+    <DescriptionInfo Name="Rapieira do Pacto" Description="Estocada célere na linha de frente. Escala com Percepção." IconName="DL_FORJA_RAPIER" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <ItemRecipe Value="ITEM_REC-DL_FORJA_RAPIER" />
+    </UnlockRecipe>
+    <ParentItemTech Value="ITEM_TECH-SWORDS" />
+  </ITEM_TECH-DL_FORJA_RAPIER>
+  <ITEM_TECH-DL_FORJA_ADAGA UpgradeCost="2">
+    <DescriptionInfo Name="Adaga de Aparar" Description="Golpe de mão esquerda. Escala com Perspicácia e atrasa a ação enfileirada do alvo." IconName="DL_FORJA_ADAGA" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <ItemRecipe Value="ITEM_REC-DL_FORJA_ADAGA" />
+    </UnlockRecipe>
+    <ParentItemTech Value="ITEM_TECH-DL_FORJA_RAPIER" />
+  </ITEM_TECH-DL_FORJA_ADAGA>
+  <ITEM_TECH-DL_FORJA_MARTELO UpgradeCost="3">
+    <DescriptionInfo Name="Martelo Quebra-Selos" Description="Golpe pesado na linha de frente. Escala com Força e causa dano verdadeiro de essência." IconName="DL_FORJA_MARTELO" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <ItemRecipe Value="ITEM_REC-DL_FORJA_MARTELO" />
+    </UnlockRecipe>
+    <ParentItemTech Value="ITEM_TECH-SWORDS" />
+  </ITEM_TECH-DL_FORJA_MARTELO>
+  <ITEM_TECH-DL_FORJA_GUISARME UpgradeCost="3">
+    <DescriptionInfo Name="Guisarme do Estradeiro" Description="Golpe de duas mãos. Escala com Força e atinge inimigos adjacentes com dano reduzido." IconName="DL_FORJA_GUISARME" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <ItemRecipe Value="ITEM_REC-DL_FORJA_GUISARME" />
+    </UnlockRecipe>
+    <ParentItemTech Value="ITEM_TECH-DL_FORJA_MARTELO" />
+  </ITEM_TECH-DL_FORJA_GUISARME>
+  <ITEM_TECH-DL_FORJA_CHICOTE UpgradeCost="2">
+    <DescriptionInfo Name="Chicote da Sentinela" Description="Ataque de uma mão na linha de frente. Escala com Perspicácia e atrasa a ação do alvo." IconName="DL_FORJA_CHICOTE" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <ItemRecipe Value="ITEM_REC-DL_FORJA_CHICOTE" />
+    </UnlockRecipe>
+    <ParentItemTech Value="ITEM_TECH-SWORDS" />
+  </ITEM_TECH-DL_FORJA_CHICOTE>
+  <ITEM_TECH-DL_FORJA_AMULETO UpgradeCost="2">
+    <DescriptionInfo Name="Medalhão da Brasa Guardada" Description="Amuleto de prata e quartzo da oficina. Aumenta Misticismo." IconName="DL_FORJA_AMULETO" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <ItemRecipe Value="ITEM_REC-DL_FORJA_AMULETO" />
+    </UnlockRecipe>
+    <ParentItemTech Value="ITEM_TECH-JEWELLERY" />
+  </ITEM_TECH-DL_FORJA_AMULETO>
+  <ITEM_TECH-DL_FORJA_AVENTAL UpgradeCost="2">
+    <DescriptionInfo Name="Avental da Forja Itinerante" Description="Ferramenta de ofício. O couro grosso protege as ferramentas e concede bônus de Fabricação." IconName="DL_FORJA_AVENTAL" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <ItemRecipe Value="ITEM_REC-DL_FORJA_AVENTAL" />
+    </UnlockRecipe>
+    <ParentItemTech Value="ITEM_TECH-ARMOURS" />
+  </ITEM_TECH-DL_FORJA_AVENTAL>
+</ITEMS_TECH>

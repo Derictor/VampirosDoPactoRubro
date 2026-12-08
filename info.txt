@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ModInfo Name="Vampiros do Pacto Rubro" Graphic="Workshop.jpg" Visibility="0">
+<ModInfo Name="Vampiro do Pacto Rubro" Graphic="Workshop.jpg" Visibility="0">
+  <DB>DATABASE_DL_FORJA_RUBRA_RECIPES_BUILDINGS.xml</DB>
+  <DB>DATABASE_DL_FORJA_RUBRA_RECIPES_RITUALS.xml</DB>
+  <DB>DATABASE_DL_FORJA_RUBRA_SKILLS_BUILDINGS.xml</DB>
+  <DB>DATABASE_DL_FORJA_RUBRA_SKILLS_PACKS.xml</DB>
+  <DB>DATABASE_DL_FORJA_RUBRA_TAGS.xml</DB>
+  <DB>DATABASE_DL_FORJA_RUBRA_TECH_BUILDING_RITUALS.xml</DB>
   <DB>DATABASE_TRAIT_CARDS.xml</DB>
   <DB>DATABASE_DES_LOCALIZATION.xml</DB>
   <DB>DATABASE_DES_NAMES.xml</DB>
@@ -15,6 +21,28 @@
   <DB>DATABASE_SUBSKILLS_CHALLENGES_OFFENCE.xml</DB>
   <DB>DATABASE_SUBSKILLS_CHALLENGES_SUPPORT.xml</DB>
   <DB>DATABASE_TAGS_QUEST.xml</DB>
+  <DB>DATABASE_DL_FORJA_RECIPES.xml</DB>
+  <DB>DATABASE_DL_FORJA_RESEARCH.xml</DB>
+  <IMAGE Name="DL_FORJA_ARCO" Path="Images/Interface/Items/DL_FORJA_ARCO.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_ARCO_Arte" Path="Images/Interface/Items/DL_FORJA_ARCO_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_BESTA" Path="Images/Interface/Items/DL_FORJA_BESTA.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_BESTA_Arte" Path="Images/Interface/Items/DL_FORJA_BESTA_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_PISTOLA" Path="Images/Interface/Items/DL_FORJA_PISTOLA.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_PISTOLA_Arte" Path="Images/Interface/Items/DL_FORJA_PISTOLA_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_RAPIER" Path="Images/Interface/Items/DL_FORJA_RAPIER.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_RAPIER_Arte" Path="Images/Interface/Items/DL_FORJA_RAPIER_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_ADAGA" Path="Images/Interface/Items/DL_FORJA_ADAGA.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_ADAGA_Arte" Path="Images/Interface/Items/DL_FORJA_ADAGA_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_MARTELO" Path="Images/Interface/Items/DL_FORJA_MARTELO.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_MARTELO_Arte" Path="Images/Interface/Items/DL_FORJA_MARTELO_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_GUISARME" Path="Images/Interface/Items/DL_FORJA_GUISARME.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_GUISARME_Arte" Path="Images/Interface/Items/DL_FORJA_GUISARME_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_CHICOTE" Path="Images/Interface/Items/DL_FORJA_CHICOTE.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_CHICOTE_Arte" Path="Images/Interface/Items/DL_FORJA_CHICOTE_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_AMULETO" Path="Images/Interface/Items/DL_FORJA_AMULETO.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_AMULETO_Arte" Path="Images/Interface/Items/DL_FORJA_AMULETO_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_AVENTAL" Path="Images/Interface/Items/DL_FORJA_AVENTAL.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="DL_FORJA_AVENTAL_Arte" Path="Images/Interface/Items/DL_FORJA_AVENTAL_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
   <SCRIPT>DL_Coop.cs</SCRIPT>
   <SCRIPT>DL_NightLord.cs</SCRIPT>
   <STORY_MODULE>DL_AForjaRubra.xml</STORY_MODULE>
@@ -27,7 +55,13 @@
   <IMAGE Name="DL_Event6" Path="Images/Interface/Events/EventAwakening.jpg" MemoryStorage="false" TagMode="false" EventImage="true" />
   <IMAGE Name="DL_PetBat" Path="Images/Interface/PetBat.png" MemoryStorage="true" TagMode="false" EventImage="false" />
   <TAG>Characters</TAG>
-  Vampiros do Pacto Rubro v0.2.6. Oficinas, pactos noturnos e transformação vampírica.
   <SCRIPT>DL_UniqueRecruitment.cs</SCRIPT>
   <IMAGE Name="DL_ClassVampire" Path="Images/Interface/DL_ClassVampire.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+Derictor Lutoar era ferreiro quando sua própria magia despertou o sangue vampírico de seus ancestrais.
+
+O QUE O MOD ADICIONA
+- Derictor como personagem recrutável, com uma oficina itinerante.
+- Pactos e resgates que podem render familiares ou aliados da noite.
+- Um rito voluntário para companheiros adultos, com cinco turnos de fraqueza antes do despertar.
+- Poderes vampíricos, visão noturna e fraqueza à luz do dia.
 </ModInfo>

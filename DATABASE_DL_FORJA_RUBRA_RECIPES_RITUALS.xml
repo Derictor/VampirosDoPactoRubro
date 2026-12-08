@@ -1,0 +1,19 @@
+<RECIPTS_RITUALS>
+  <RITUAL_REC-DL_FORJA_RUBRA UseCount="-1" WorkCost="200">
+    <Script ScriptName="Rit_FireGift" />
+    <RecipeBase ResearchCost="1" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Têmpera de Brasa" Description="Concede ao grupo o efeito ritual Dom do Fogo." IconName="RitualFireGift" />
+      <CountedTag Tag="TAG-BUILDING_RITUAL" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="28">
+          <Resource Value="RES-WOOD" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="15">
+          <Resource Value="RES-IRON" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+  </RITUAL_REC-DL_FORJA_RUBRA>
+</RECIPTS_RITUALS>
