@@ -27,3 +27,8 @@ Derictor começava por carta UseCost=2 e UnlockCost=2 no domínio Magia; recruta
 Carta UnlockCost=12, UseCost=5, Magia (relacionado a Horz e Nyia; não existe domínio Sombra separado no código). Evento noturno reduzido para rolagem de 12%, mantendo turno mínimo 29.
 ### DEPOIS
 Confirmar carta, domínio, exigência de noite e exclusividade de personagem; eventos de rituais/forja dependentes de recursos não devem ficar aleatórios.
+
+
+### Ajuste do custo de desbloqueio (conferência visual)
+- God Points observados no perfil: 2. Derictor passa a UnlockCost 2 e UseCost 5, domínio Magia. Chance de recrutamento noturno 12%, a partir do turno 29.
+- Teste da carta por Horz/Nyia ainda pendente.
